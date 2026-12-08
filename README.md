@@ -1,5 +1,7 @@
 # راه‌اندازی سرور Discord مجموعه Tizandish
 
+[English documentation](README.en.md) · [راهنمای کامل فارسی](README.fa.md) · [سیاست امنیتی](SECURITY.md)
+
 ابزار سبک و قابل‌تکرار برای آماده‌سازی ساختار اولیه سرور Discord از طریق GitHub Actions؛ بدون نیاز به سرور یا هاست دائمی.
 
 ## چه چیزی ایجاد می‌شود؟
