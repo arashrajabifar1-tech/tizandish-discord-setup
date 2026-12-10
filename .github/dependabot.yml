@@ -11,6 +11,14 @@ updates:
     labels:
       - dependencies
       - automation
+    groups:
+      actions:
+        patterns:
+          - "*"
+        update-types:
+          - major
+          - minor
+          - patch
   - package-ecosystem: pip
     directory: /
     schedule:
@@ -22,3 +30,11 @@ updates:
     labels:
       - dependencies
       - automation
+    groups:
+      python-packages:
+        patterns:
+          - "*"
+        update-types:
+          - major
+          - minor
+          - patch
