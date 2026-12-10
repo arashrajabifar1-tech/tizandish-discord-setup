@@ -3,6 +3,13 @@ name: Prepare Tizandish Discord Server
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
+    paths:
+      - 'requirements.txt'
+      - 'bot/**'
+      - 'tests/**'
+      - '.github/workflows/setup-discord.yml'
   workflow_dispatch:
     inputs:
       confirm_apply:
